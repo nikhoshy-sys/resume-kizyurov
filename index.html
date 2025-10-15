@@ -1,1 +1,89 @@
 <h1>Кызьюров Никита</h1>
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Резюме - Кызьюров Никита</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+            background-color: #f4f4f4;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        h1, h2 {
+            color: #333;
+        }
+        .section {
+            margin-bottom: 20px;
+        }
+        .button {
+            background-color: #007bff;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+        .button:hover {
+            background-color: #0056b3;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Кызьюров Никита</h1>
+        
+        <div class="section">
+            <h2>Контактная информация</h2>
+            <p>Email: nikita.kizyurov@example.com</p>
+            <p>Телефон: +7 (999) 123-45-67</p>
+            <p>Город: Москва</p>
+        </div>
+
+        <div class="section">
+            <h2>Образование</h2>
+            <p>Студент IT-специальности</p>
+            <p>Изучаю Git, HTML, CSS, JavaScript</p>
+        </div>
+
+        <div class="section">
+            <h2>Навыки</h2>
+            <ul>
+                <li>HTML5, CSS3</li>
+                <li>JavaScript (базовый)</li>
+                <li>Git и GitHub</li>
+                <li>Работа с ветками</li>
+                <li>Слияние веток</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>Опыт работы</h2>
+            <p>Практика работы с системой контроля версий Git</p>
+            <p>Выполнение учебных проектов</p>
+        </div>
+    </div>
+</body>
+</html>
+<div class="section">
+    <h2>Подписаться на новости</h2>
+    <button class="button" onclick="subscribe()">Подписаться на новости</button>
+</div>
+
+<script>
+    function subscribe() {
+        alert('Спасибо за подписку, Кызьюров Никита!');
+    }
+</script>
